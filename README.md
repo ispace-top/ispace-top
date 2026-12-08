@@ -74,7 +74,7 @@
 
 ---
 
-## ✍️ 最近文章
+## 📝 最近文章
 
 <!--START_SECTION:blog-->
 - [异步并发模型的进化之路：从 Linux 内核进程到 Kotlin 协程，各平台的异步方式对比](https://blog.ispace.top/archives/WuNX6P3U) · 2026-06-13
