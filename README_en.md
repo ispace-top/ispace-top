@@ -15,7 +15,7 @@ An engineer focusing on **Mobile Application Development and Frontend Technologi
 I am passionate about **building high-performance, user-friendly software solutions** and enjoy exploring emerging technologies.
 Here, you can see my technological explorations, open-source contributions, and project practices.
 
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=ispace-top&show_icons=true&theme=transparent&count_private=true)
+![GitHub Stats](./profile/stats.svg)
 
 </div>
 

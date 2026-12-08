@@ -19,7 +19,7 @@
 在这里，你可以看到我的技术探索、开源贡献和项目实践。
 
 <!-- GitHub Readme Stats - 可以选择更匹配你个人主题的颜色，目前使用 transparent -->
-![数据统计](https://github-readme-stats-sigma-five.vercel.app/api?username=ispace-top&show_icons=true&theme=transparent&count_private=true)
+![数据统计](./profile/stats.svg)
 
 </div>
 
