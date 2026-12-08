@@ -1,0 +1,82 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="嘿手大叔 iSpace — 移动开发 · 前端工程 · 自托管与开源">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#070D18"/>
+      <stop offset="0.55" stop-color="#0A1526"/>
+      <stop offset="1" stop-color="#0C1730"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 120) rotate(90) scale(200 320)">
+      <stop offset="0" stop-color="#4C8DFF" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#4C8DFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-purple" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(880 260) rotate(90) scale(150 220)">
+      <stop offset="0" stop-color="#7C5CFF" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5EA8FF"/>
+      <stop offset="1" stop-color="#7C5CFF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow-blue)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow-purple)"/>
+
+  <!-- 左侧：自我介绍 -->
+  <text x="64" y="74" fill="#6E8BC0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="4">HELLO, WORLD</text>
+  <text x="63" y="134" fill="#EAF2FF" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="58" font-weight="700" letter-spacing="1">嘿手大叔 · iSpace</text>
+  <text x="66" y="176" fill="#8FB4EA" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="22">移动开发 · 前端工程 · 自托管与开源</text>
+  <rect x="64" y="196" width="220" height="4" rx="2" fill="url(#accent)"/>
+
+  <g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="15" font-weight="600">
+    <rect x="64" y="220" width="92" height="30" rx="15" fill="#4C8DFF" fill-opacity="0.14" stroke="#4C8DFF" stroke-opacity="0.45"/>
+    <text x="110" y="240" fill="#9CC4FF" text-anchor="middle">Android</text>
+
+    <rect x="166" y="220" width="92" height="30" rx="15" fill="#7C5CFF" fill-opacity="0.14" stroke="#7C5CFF" stroke-opacity="0.45"/>
+    <text x="212" y="240" fill="#B9A8FF" text-anchor="middle">Kotlin</text>
+
+    <rect x="268" y="220" width="122" height="30" rx="15" fill="#4C8DFF" fill-opacity="0.14" stroke="#4C8DFF" stroke-opacity="0.45"/>
+    <text x="329" y="240" fill="#9CC4FF" text-anchor="middle">TypeScript</text>
+
+    <rect x="400" y="220" width="104" height="30" rx="15" fill="#4C8DFF" fill-opacity="0.14" stroke="#4C8DFF" stroke-opacity="0.45"/>
+    <text x="452" y="240" fill="#9CC4FF" text-anchor="middle">NAS 玩家</text>
+
+    <rect x="514" y="220" width="86" height="30" rx="15" fill="#7C5CFF" fill-opacity="0.14" stroke="#7C5CFF" stroke-opacity="0.45"/>
+    <text x="557" y="240" fill="#B9A8FF" text-anchor="middle">开源</text>
+  </g>
+
+  <!-- 右侧：终端窗口 -->
+  <g>
+    <rect x="790" y="54" width="330" height="192" rx="14" fill="#0A1425" stroke="#3B4D71" stroke-width="1.5"/>
+    <rect x="790" y="54" width="330" height="34" rx="14" fill="#101E36"/>
+    <rect x="790" y="74" width="330" height="14" fill="#101E36"/>
+    <circle cx="812" cy="71" r="5" fill="#FF5F57"/>
+    <circle cx="830" cy="71" r="5" fill="#FEBC2E"/>
+    <circle cx="848" cy="71" r="5" fill="#28C840"/>
+    <text x="1108" y="76" fill="#4F668F" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" text-anchor="end">~/ispace</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+      <text x="814" y="116" fill="#5E7BA8">$ whoami</text>
+      <text x="814" y="142" fill="#8CC4FF">ispace-top</text>
+      <text x="814" y="168" fill="#5E7BA8">$ cat focus.json</text>
+      <text x="814" y="194" fill="#9CC4FF">{ "mobile": "Android",</text>
+      <text x="814" y="220" fill="#B9A8FF">  "web": "TS / Vue",</text>
+    </g>
+    <text x="814" y="246" fill="#7FE0AE">  "home": "self-hosted NAS" }</text>
+    <rect x="1086" y="232" width="9" height="17" fill="#7FE0AE" fill-opacity="0.9"/>
+
+    <!-- 装饰环与节点 -->
+    <circle cx="1006" cy="132" r="150" stroke="#4C8DFF" stroke-opacity="0.10" stroke-dasharray="4 8"/>
+    <circle cx="1130" cy="86" r="5" fill="#7C5CFF"/>
+    <circle cx="880" cy="230" r="4" fill="#4C8DFF"/>
+    <circle cx="1150" cy="200" r="3" fill="#5EA8FF" fill-opacity="0.6"/>
+  </g>
+</svg>

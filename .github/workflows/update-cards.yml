@@ -1,10 +1,14 @@
-name: Update README cards
+name: Update README widgets
 
 on:
   schedule:
-    # Runs once daily at 03:00 UTC (11:00 Asia/Shanghai)
+    # 每天 03:00 UTC（北京时间 11:00）更新一次
     - cron: "0 3 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: update-readme-widgets
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -13,23 +17,108 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - name: Checkout
+        uses: actions/checkout@v7
         with:
-          # Use the PAT so the commit can be pushed back and private stats stay available.
+          # 使用 PAT 以便提交能推回仓库，并可统计私有仓库数据
           token: ${{ secrets.GH_TOKEN }}
 
       - name: Generate stats card
+        continue-on-error: true
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=transparent&count_private=true
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=transparent&count_private=true&hide_border=true
           path: profile/stats.svg
           token: ${{ secrets.GH_TOKEN }}
 
-      - name: Commit cards
+      - name: Generate top languages card
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=transparent&hide_border=true
+          path: profile/top-langs.svg
+          token: ${{ secrets.GH_TOKEN }}
+
+      - name: Generate pin card - WeChatNotify
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=WeChatNotify&theme=transparent&hide_border=true
+          path: profile/pin-WeChatNotify.svg
+          token: ${{ secrets.GH_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate pin card - syno-cert-renewer
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=syno-cert-renewer&theme=transparent&hide_border=true
+          path: profile/pin-syno-cert-renewer.svg
+          token: ${{ secrets.GH_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate pin card - WiseEye
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=WiseEye&theme=transparent&hide_border=true
+          path: profile/pin-WiseEye.svg
+          token: ${{ secrets.GH_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate pin card - iPanel
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=iPanel&theme=transparent&hide_border=true
+          path: profile/pin-iPanel.svg
+          token: ${{ secrets.GH_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate pin card - GramDrive
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=GramDrive&theme=transparent&hide_border=true
+          path: profile/pin-GramDrive.svg
+          token: ${{ secrets.GH_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate pin card - ispace_doc
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=ispace_doc&theme=transparent&hide_border=true
+          path: profile/pin-ispace_doc.svg
+          token: ${{ secrets.GH_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate contribution snake
+        continue-on-error: true
+        uses: platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GH_TOKEN }}
+          outputs: |
+            profile/snake.svg
+            profile/snake-dark.svg?palette=github-dark
+
+      - name: Update blog posts section
+        continue-on-error: true
+        run: python3 .github/scripts/update_blog.py
+
+      - name: Commit widgets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git commit -m "Update README cards" || exit 0
+          git add profile/*.svg README.md README_en.md
+          git commit -m "chore: update README widgets" || exit 0
           git push
