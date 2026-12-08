@@ -43,24 +43,30 @@
 <div align="left" width="85%">
 <!--START_SECTION:waka-->
   
-⏰ **我是早起的 🐤** 
+⏰ **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     215 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
-🌆 白天                     636 commits         ██████████░░░░░░░░░░░░░░░   41.87 % 
-🌃 傍晚                     637 commits         ██████████░░░░░░░░░░░░░░░   41.94 % 
+🌞 早晨                     215 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
+🌆 白天                     636 commits         ██████████░░░░░░░░░░░░░░░   41.81 % 
+🌃 傍晚                     639 commits         ███████████░░░░░░░░░░░░░░   42.01 % 
 🌙 晚上                     31 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
 ```
 
 
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
+```
+
 📝 **我最常使用 JavaScript** 
 
 ```text
-JavaScript               6 repos             █████████░░░░░░░░░░░░░░░░   35.29 % 
-TypeScript               5 repos             ███████░░░░░░░░░░░░░░░░░░   29.41 % 
-Python                   2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-Vue                      2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-Kotlin                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+JavaScript               6 repos             ████████░░░░░░░░░░░░░░░░░   33.33 % 
+TypeScript               5 repos             ███████░░░░░░░░░░░░░░░░░░   27.78 % 
+Kotlin                   2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+Python                   2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+Vue                      2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
 ```
 
 
@@ -70,7 +76,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ispace-top/ispace-top/main/assets/bar_graph.png)
 
 
- Last Updated on 31/10/2026 21:49:20 UTC
+ Last Updated on 08/12/2026 14:48:53 UTC
 <!--END_SECTION:waka-->
 
 </div>
