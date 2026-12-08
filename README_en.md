@@ -38,25 +38,33 @@ Here, you can see my technological explorations, open-source contributions, and 
 
 <div align="left" width="85%">
 <!--START_SECTION:waka-->
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2018%20mins-blue?style=flat)
+
   
 ⏰ **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                215 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
-🌆 Daytime                636 commits         ██████████░░░░░░░░░░░░░░░   41.87 % 
-🌃 Evening                637 commits         ██████████░░░░░░░░░░░░░░░   41.94 % 
+🌞 Morning                215 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
+🌆 Daytime                636 commits         ██████████░░░░░░░░░░░░░░░   41.81 % 
+🌃 Evening                639 commits         ███████████░░░░░░░░░░░░░░   42.01 % 
 🌙 Night                  31 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
 ```
 
 
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
+```
+
 📝 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               6 repos             █████████░░░░░░░░░░░░░░░░   35.29 % 
-TypeScript               5 repos             ███████░░░░░░░░░░░░░░░░░░   29.41 % 
-Python                   2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-Vue                      2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-Kotlin                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+JavaScript               6 repos             ████████░░░░░░░░░░░░░░░░░   33.33 % 
+TypeScript               5 repos             ███████░░░░░░░░░░░░░░░░░░   27.78 % 
+Kotlin                   2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+Python                   2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+Vue                      2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
 ```
 
 
@@ -66,7 +74,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ispace-top/ispace-top/main/assets/bar_graph.png)
 
 
- Last Updated on 31/10/2026 21:50:08 UTC
+ Last Updated on 08/12/2026 14:49:40 UTC
 <!--END_SECTION:waka-->
 
 </div>
