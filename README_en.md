@@ -7,7 +7,7 @@
 
 ### 👋 Hello, I'm iSpace! | [中文版](./README.md)
 
-[![](https://komarev.com/ghpvc/?username=ispace-top&color=brightgreen&label=%20%20%20👁%20Profile%20Views%20%20%20%20)](https://github.com/isace-top) &nbsp;
+[![](https://komarev.com/ghpvc/?username=ispace-top&color=brightgreen&label=%20%20%20👁%20Profile%20Views%20%20%20%20)](https://github.com/ispace-top) &nbsp;
 [![](https://img.shields.io/badge/🌐_Blog-blog.ispace.top-brightgreen)](https://blog.ispace.top) &nbsp;
 [![](https://img.shields.io/badge/✉️_wapedkj@sina.com-blue?logo=gmail)](mailto:wapedkj@sina.com) &nbsp;
 
