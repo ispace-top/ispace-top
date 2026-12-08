@@ -105,24 +105,16 @@
 <summary>Click to expand WakaTime stats (auto-updated daily)</summary>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2018%20mins-blue?style=flat)
-
   
 ⏰ **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                215 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
-🌆 Daytime                636 commits         ██████████░░░░░░░░░░░░░░░   41.81 % 
-🌃 Evening                639 commits         ███████████░░░░░░░░░░░░░░   42.01 % 
-🌙 Night                  31 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
+🌞 Morning                156 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
+🌆 Daytime                441 commits         ███████████░░░░░░░░░░░░░░   43.84 % 
+🌃 Evening                381 commits         █████████░░░░░░░░░░░░░░░░   37.87 % 
+🌙 Night                  28 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
 ```
 
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
 
 📝 **I Mostly Code in JavaScript** 
 
@@ -141,7 +133,7 @@ Vue                      2 repos             ███░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ispace-top/ispace-top/main/assets/bar_graph.png)
 
 
- Last Updated on 08/12/2026 14:49:40 UTC
+ Last Updated on 08/12/2026 16:19:49 UTC
 <!--END_SECTION:waka-->
 
 </details>
