@@ -109,21 +109,21 @@
 ⏰ **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     167 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.55 % 
-🌆 白天                     487 commits         ███████████░░░░░░░░░░░░░░   42.42 % 
-🌃 傍晚                     448 commits         ██████████░░░░░░░░░░░░░░░   39.02 % 
-🌙 晚上                     46 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
+🌞 早晨                     179 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.43 % 
+🌆 白天                     487 commits         ██████████░░░░░░░░░░░░░░░   41.98 % 
+🌃 傍晚                     448 commits         ██████████░░░░░░░░░░░░░░░   38.62 % 
+🌙 晚上                     46 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
 ```
 
 
 📝 **我最常使用 JavaScript** 
 
 ```text
-JavaScript               6 repos             ████████░░░░░░░░░░░░░░░░░   31.58 % 
-TypeScript               5 repos             ███████░░░░░░░░░░░░░░░░░░   26.32 % 
-Python                   3 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
-Kotlin                   2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
-Vue                      2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
+JavaScript               6 repos             ████████░░░░░░░░░░░░░░░░░   30.00 % 
+TypeScript               5 repos             ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+Python                   4 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
+Kotlin                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
+Vue                      2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
 ```
 
 
@@ -133,7 +133,7 @@ Vue                      2 repos             ███░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ispace-top/ispace-top/main/assets/bar_graph.png)
 
 
- Last Updated on 20/12/2026 21:52:56 UTC
+ Last Updated on 22/12/2026 00:58:15 UTC
 <!--END_SECTION:waka-->
 
 </details>
