@@ -109,10 +109,10 @@
 ⏰ **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                328 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.49 % 
-🌆 Daytime                929 commits         ███████████░░░░░░░░░░░░░░   43.86 % 
-🌃 Evening                772 commits         █████████░░░░░░░░░░░░░░░░   36.45 % 
-🌙 Night                  89 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
+🌞 Morning                374 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.57 % 
+🌆 Daytime                1091 commits        ███████████░░░░░░░░░░░░░░   42.50 % 
+🌃 Evening                1001 commits        ██████████░░░░░░░░░░░░░░░   38.99 % 
+🌙 Night                  101 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.93 % 
 ```
 
 
@@ -120,10 +120,10 @@
 
 ```text
 JavaScript               6 repos             ████████░░░░░░░░░░░░░░░░░   30.00 % 
+TypeScript               5 repos             ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
 Python                   4 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
-TypeScript               4 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
-Vue                      3 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
 Kotlin                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
+Vue                      2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
 ```
 
 
@@ -133,7 +133,7 @@ Kotlin                   2 repos             ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ispace-top/ispace-top/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 02:05:05 UTC
+ Last Updated on 29/12/2026 23:55:07 UTC
 <!--END_SECTION:waka-->
 
 </details>
