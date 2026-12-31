@@ -51,13 +51,13 @@ jobs:
           token: ${{ secrets.GH_TOKEN }}
           fail_on_error: true
 
-      - name: Generate pin card - syno-cert-renewer
+      - name: Generate pin card - SynoCertRenewer
         continue-on-error: true
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=syno-cert-renewer&theme=transparent&hide_border=true
-          path: profile/pin-syno-cert-renewer.svg
+          options: username=${{ github.repository_owner }}&repo=SynoCertRenewer&theme=transparent&hide_border=true
+          path: profile/pin-SynoCertRenewer.svg
           token: ${{ secrets.GH_TOKEN }}
           fail_on_error: true
 
@@ -91,13 +91,13 @@ jobs:
           token: ${{ secrets.GH_TOKEN }}
           fail_on_error: true
 
-      - name: Generate pin card - ispace_doc
+      - name: Generate pin card - iSpaceDoc
         continue-on-error: true
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=ispace_doc&theme=transparent&hide_border=true
-          path: profile/pin-ispace_doc.svg
+          options: username=${{ github.repository_owner }}&repo=iSpaceDoc&theme=transparent&hide_border=true
+          path: profile/pin-iSpaceDoc.svg
           token: ${{ secrets.GH_TOKEN }}
           fail_on_error: true
 
