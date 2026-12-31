@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./docs/banner.svg" alt="嘿手大叔 · iSpace" width="100%">
 
-  <h3>👋 你好，我是「嘿手大叔」（iSpace）</h3>
+  <h3>👋 你好，我是「嘿手大叔」</h3>
 
   <p>
     <a href="https://blog.ispace.top"><img src="https://img.shields.io/badge/🌐_博客-blog.ispace.top-2ea44f?style=flat-square" alt="博客" /></a>
