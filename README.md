@@ -61,7 +61,7 @@
 
 <p align="center">
   <a href="https://github.com/ispace-top/WeChatNotify"><img src="./profile/pin-WeChatNotify.svg" alt="WeChatNotify" width="420" /></a>
-  <a href="https://github.com/ispace-top/syno-cert-renewer"><img src="./profile/pin-syno-cert-renewer.svg" alt="syno-cert-renewer" width="420" /></a>
+  <a href="https://github.com/ispace-top/SynoCertRenewer"><img src="./profile/pin-SynoCertRenewer.svg" alt="SynoCertRenewer" width="420" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/ispace-top/WiseEye"><img src="./profile/pin-WiseEye.svg" alt="WiseEye" width="420" /></a>
@@ -69,7 +69,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/ispace-top/GramDrive"><img src="./profile/pin-GramDrive.svg" alt="GramDrive" width="420" /></a>
-  <a href="https://github.com/ispace-top/ispace_doc"><img src="./profile/pin-ispace_doc.svg" alt="ispace_doc" width="420" /></a>
+  <a href="https://github.com/ispace-top/iSpaceDoc"><img src="./profile/pin-iSpaceDoc.svg" alt="iSpaceDoc" width="420" /></a>
 </p>
 
 ---
