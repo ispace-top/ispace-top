@@ -1,8 +1,8 @@
 
       <svg
         width="400"
-        height="120"
-        viewBox="0 0 400 120"
+        height="150"
+        viewBox="0 0 400 150"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -122,10 +122,10 @@
     
 
     <text class="description" x="25" y="-5"> 
-      <tspan dy="1.2em" x="25">i&#183;Space Doc &#29233;&#24605;&#25991;&#26723;</tspan>
+      <tspan dy="1.2em" x="25">&#29233;&#24605;&#25991;&#26723;（i&#183;Space Doc）：&#20225;&#19994;&#32423;&#31169;&#26377;&#20113;&#25991;&#26723;&#19982;&#30693;&#35782;&#31649;&#29702;&#24179;</tspan><tspan dy="1.2em" x="25">&#21488;，&#25903;&#25345; Markdown / &#34920;&#26684;&#12289;&#22242;&#38431;&#21327;&#20316;&#12289;OIDC / LDAP / &#20225;&#19994;</tspan><tspan dy="1.2em" x="25">&#24494;&#20449; / &#38025;&#38025;&#35748;&#35777;&#19982;&#31169;&#26377;&#21270;&#37096;&#32626;&#12290;</tspan>
     </text>
 
-    <g transform="translate(30, 45)">
+    <g transform="translate(30, 75)">
       <g transform="translate(0, 0)">
     <g data-testid="primary-lang">
       <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#f1e05a" />
@@ -145,7 +145,7 @@
     </g><g transform="translate(20, 0)"><text data-testid="stargazers" class="gray">1</text></g></g>
     </g>
     
-  <svg x="0" y="0"><g transform="translate(-3, 68)">
+  <svg x="0" y="0"><g transform="translate(-3, 98)">
       
     </g></svg>
     
